@@ -1,0 +1,115 @@
+<p
+        style="
+    font-family: Calibri, Arial, Helvetica, sans-serif;
+    font-size: 11pt;
+    margin: 0 0 10px 0;
+  "
+>
+    Добрый день
+</p>
+
+<p
+        style="
+    font-family: Calibri, Arial, Helvetica, sans-serif;
+    font-size: 11pt;
+    margin: 0 0 10px 0;
+  "
+>
+    Выпущен прикладной патч версии <b>{{ .Ver }}</b>
+</p>
+
+<p
+        style="
+    font-family: Calibri, Arial, Helvetica, sans-serif;
+    font-size: 11pt;
+    margin: 0 0 10px 0;
+  "
+>
+<p style="font-family: Calibri, Arial, Helvetica, sans-serif; font-size: 11pt; margin: 0 0 10px 0;">
+    <b>Патч:</b><br />
+    <a href="{{ .PatchUrl }}">{{ .PatchUrl }}</a>
+</p>
+
+<p style="font-family: Calibri, Arial, Helvetica, sans-serif; font-size: 11pt; margin: 0 0 10px 0;">
+    <b>Скрипт для сборки внешнего патча:</b><br />
+    <a href="{{ .SqlUrl }}">{{ .SqlUrl }}</a>
+</p>
+<p
+        style="
+    font-family: Calibri, Arial, Helvetica, sans-serif;
+    font-size: 11pt;
+    margin: 0 0 4px 0;
+  "
+>
+    <b>Изменения:</b>
+</p>
+
+<table style="border-collapse: collapse; margin: 0 0 15px 0">
+    <tbody>
+    {{ range .Issues }}
+
+    <tr>
+        <td
+                style="
+          padding: 4px 6px;
+          font-family: Calibri, Arial, Helvetica, sans-serif;
+          font-size: 10pt;
+          border-bottom: 1px solid #e0e0e0;
+        "
+        >
+            <a
+                    href="https://your-jira/browse/{{ .Key }}"
+                    style="color: #0052cc; text-decoration: none"
+            >
+                <b>{{ .Key }}</b> — {{ .Summary }}
+            </a>
+        </td>
+    </tr>
+
+    {{ end }}
+    </tbody>
+</table>
+
+<p
+        style="
+    font-family: Calibri, Arial, Helvetica, sans-serif;
+    font-size: 9pt;
+    color: #000;
+    margin: 0;
+  "
+>
+    С уважением,<br/>
+    <b>...</b>
+</p>
+
+<br/>
+
+<p
+        style="
+    font-family: Calibri, Arial, Helvetica, sans-serif;
+    font-size: 9pt;
+    margin: 0;
+  "
+>
+    Developer<br/>
+</p>
+
+<p
+        style="
+    font-family: Calibri, Arial, Helvetica, sans-serif;
+    font-size: 9pt;
+    margin: 0;
+  "
+>
+    <b>Тел.:</b>
+</p>
+
+<p
+        style="
+    font-family: Calibri, Arial, Helvetica, sans-serif;
+    font-size: 9pt;
+    margin: 0 0 10px 0;
+  "
+>
+    <b>ТГ:</b>
+</p>

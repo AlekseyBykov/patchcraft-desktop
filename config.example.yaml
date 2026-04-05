@@ -1,0 +1,26 @@
+repo-dir: /path/to/repo
+
+mail:
+  smtp-host: smtp.example.com
+  smtp-port: 587
+  username: YOUR_USER
+  password: YOUR_PASSWORD
+  from: sender@example.com
+  to: recipient@example.com
+
+nexus:
+  url: https://your-nexus-url
+  repository: patch
+  username: YOUR_USER
+  password: YOUR_PASSWORD
+
+jira:
+  base-url: https://your-jira
+  auth:
+    username: YOUR_USER
+    password: YOUR_PASSWORD
+
+matrix:
+  webhook:
+    app-patch: YOUR_URL
+    micro-patch: YOUR_URL

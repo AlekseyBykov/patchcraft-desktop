@@ -1,0 +1,80 @@
+# =========================
+# Go
+# =========================
+
+bin/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+*.test
+*.out
+*.log
+
+# Go build cache
+*.coverprofile
+*.prof
+
+# =========================
+# Wails build output
+# =========================
+
+build/
+dist/
+
+# =========================
+# Node / Vite
+# =========================
+
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =========================
+# IDE
+# =========================
+
+# GoLand / IntelliJ
+.idea/
+*.iml
+
+# VSCode
+.vscode/
+
+# =========================
+# OS
+# =========================
+
+.DS_Store
+Thumbs.db
+
+# =========================
+# Wails generated bindings
+# =========================
+
+frontend/wailsjs/runtime/
+frontend/wailsjs/go/
+
+# =========================
+# Environment / local config
+# =========================
+
+.env
+.env.local
+.env.*
+
+# =========================
+# Logs
+# =========================
+
+logs/
+*.log
+
+config.yaml
