@@ -2,6 +2,10 @@
 
 A desktop tool for automating patch creation (application patches, micro patches, task-based patches).
 
+<p align="left">
+  <img src="docs/images/patchcraft-desktop.png" alt="PatchCraft Desktop UI" width="800"/>
+</p>
+
 ## Features
 
 * Build ZIP patches from a prototype
